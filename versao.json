@@ -1,9 +1,9 @@
 {
-    "versionCode":  148,
-    "versionName":  "1.66.0",
-    "notes":  "Atualizações sem o limite de 60 (lendo, assistindo e favoritas); Quero Ler vira Lendo no 3º capítulo; obra terminada vai para Completo e sai dos Recentes; Recentes com 15; correções no player de animes e em capítulos travados pelo site.",
+    "versionCode":  149,
+    "versionName":  "1.66.1",
+    "notes":  "Liberar capitulo no site parou de travar: voltar do celular volta um passo, anuncios abrem em aba separada e links de outros apps pedem confirmacao.",
     "apk":  {
-                "geral":  "https://github.com/AndreLFarias/lumina-releases/releases/download/v1.66.0/lumina-1.66.0.apk",
-                "adulto":  "https://github.com/AndreLFarias/lumina-releases/releases/download/v1.66.0/lumina-migrar-1.66.0.apk"
+                "geral":  "https://github.com/AndreLFarias/lumina-releases/releases/download/v1.66.1/lumina-1.66.1.apk",
+                "adulto":  "https://github.com/AndreLFarias/lumina-releases/releases/download/v1.66.1/lumina-migrar-1.66.1.apk"
             }
 }
